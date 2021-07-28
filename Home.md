@@ -2,7 +2,7 @@
 A 1943 The battle of Midway style type plane game, enemies will come out of no where so be prepared
 
 How do you win/lose
-get a high score and dont die 
+get a high score and don't die 
 
 .what keys are used to play
 W,A,S,D = Movement, Space = Shoot
