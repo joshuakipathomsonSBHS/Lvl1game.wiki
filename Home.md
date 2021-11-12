@@ -1,14 +1,14 @@
 .What is the game
-A 1943 The battle of Midway style type plane game, enemies will come out of no where so be prepared
+A 1943 The battle of Midway style type plane game, enemies will come out of no where so be prepared. you have 3 lives and infinte amount of bullets so be wise with your lives and the difficulty you picked 
 
 How do you win/lose
-get a high score and don't die 
+get a high score and don't die. 
 
 .what keys are used to play
-W,A,S,D = Movement, Space = Shoot
+up key, left key, down key, right key = Movement, Space = Shoot
 .what vars , constants and functions are needed
 
-eg var playerXpos = num
+ var playerXpos = num
    var playerYpos = num
    var playerXspeed = num
    var playerYspeed = num
@@ -18,17 +18,30 @@ eg var playerXpos = num
    var EnemiesXspeed = num
    var EnemiesYspeed = num
 
-    var BossXpos = num
-     var BossXspeed = num
+
 
 functions 
 playerMove
 enemyMove
-BossMove
+updateLives
+updateScore
+drawEnemy
+keyPressed
+keyReleased
+bulletShoot
+
+
 
 constant
 playerSize
 enemySize
-BossSize
+bulletSize
+Lives
+RIGHT_KEY
+LEFT_KEY
+DOWN_KEY
+UP_KEY
+
+
 - add details to the functions 
 
